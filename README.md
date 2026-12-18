@@ -1,7 +1,10 @@
+![Açık İlim Protokolü: Kapalı Devre Kültüründen Kamusal Akıl Mimarisine](gorseller/kapak-banner.jpg)
+
 # Açık İlim Protokolü: Kapalı Devre Kültüründen Kamusal Akıl Mimarisine
 
-[![Lisans: CC BY-SA 4.0](https://img.shields.io/badge/Lisans-CC%20BY--SA%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by-sa/4.0/)
-[![Durum: Yaşayan Protokol](https://img.shields.io/badge/Durum-Ya%C5%9Fayan%20Protokol-2ea44f.svg)](#)
+[![Lisans: CC BY-SA 4.0](https://img.shields.io/badge/Lisans-CC%20BY--SA%204.0-lightgrey.svg)](LICENSE)
+[![Doğrulama](https://github.com/bahattinyunus/acik-ilim-protokolu/actions/workflows/dogrulama.yml/badge.svg)](https://github.com/bahattinyunus/acik-ilim-protokolu/actions/workflows/dogrulama.yml)
+[![Durum: Yaşayan Protokol](https://img.shields.io/badge/Durum-Ya%C5%9Fayan%20Protokol-2ea44f.svg)](CHANGELOG.md)
 [![Disiplinler: Epistemoloji • Tarih • Sosyoloji • Mühendislik](https://img.shields.io/badge/Kapsam-Disiplinleraras%C4%B1%20Analiz-1f6feb.svg)](#)
 [![Katkıya Açık](https://img.shields.io/badge/Pull%20Request-A%C3%A7%C4%B1k-orange.svg)](#13-katk%C4%B1da-bulunma-ve-protokol-y%C3%B6neti%C5%9Fimi)
 
@@ -24,6 +27,19 @@ Protokol, iki temel zihniyet ve kurumsal mimari arasındaki gerilimi merkeze al�
 
 Bu çalışma; günümüzdeki bir teknoloji şirketinin kullandığı açık kaynak kütüphaneye yama (`upstream PR`) göndermekten kaçınmasıyla, üniversite amfisinde üst sınıfların çıkmış sınav sorularını *"devrecilik"* tekelinde tutması, Orta Çağ loncalarının *"meslek sırrı"* korumacılığı ve kadim ilim geleneklerindeki *"ketm-i ilm"* (bilgiyi gizleme) yasağının tarihsel ihlalleri arasında doğrudan bir yapısal süreklilik bulunduğunu savunur.
 
+### Depo Haritası ve Hızlı Başlangıç
+
+| Bileşen | Yol / Bağlantı | Amaç |
+| :--- | :--- | :--- |
+| **İlk PR Rehberi** | [`rehberler/ilk-pr-rehberi.md`](rehberler/ilk-pr-rehberi.md) | Öğrenci ve geliştiriciler için sıfırdan ilk açık kaynak katkısı |
+| **OSPO Kurulum Rehberi** | [`rehberler/ospo-kurulum-rehberi.md`](rehberler/ospo-kurulum-rehberi.md) | Şirket ve üniversiteler için 90 günlük açık kaynak ofisi planı |
+| **Kampüs Arşiv Rehberi** | [`rehberler/kampus-arsiv-baslangic.md`](rehberler/kampus-arsiv-baslangic.md) | Telifsiz ve sürdürülebilir bölüm arşivi kurma kılavuzu |
+| **Kavram Sözlüğü** | [`rehberler/kavram-sozlugu.md`](rehberler/kavram-sozlugu.md) | Manifestodaki disiplinlerarası terimlerin kısa sözlüğü |
+| **Arşiv Oluşturucu CLI** | [`araclar/arsiv-olustur.py`](araclar/arsiv-olustur.py) | Tek komutla bölümünüze özel açık arşiv deposu üretir |
+| **Doğrulama Aracı** | [`araclar/arsiv-dogrula.py`](araclar/arsiv-dogrula.py) | Kırık Markdown bağlantıları ve adlandırma kurallarını denetler |
+| **Hazır Kampüs Şablonu** | [`sablonlar/bolum-acik-arsiv/`](sablonlar/bolum-acik-arsiv/) | Kopyalanıp hemen kullanılabilecek standart arşiv yapısı |
+| **Benimseyenler Dizini** | [`BENIMSEYENLER.md`](BENIMSEYENLER.md) | Protokolü uygulayan bölüm ve toplulukların ortak listesi |
+
 ---
 
 ## İçindekiler
@@ -41,6 +57,7 @@ Bu çalışma; günümüzdeki bir teknoloji şirketinin kullandığı açık kay
 11. [Açık Kaynak ve Açık Bilgi Lisanslama Matrisi](#11-a%C3%A7%C4%B1k-kaynak-ve-a%C3%A7%C4%B1k-bilgi-lisanslama-matrisi)
 12. [Disiplinlerarası Okuma ve Referans Bibliyografyası](#12-disiplinleraras%C4%B1-okuma-ve-referans-bibliyografyas%C4%B1)
 13. [Katkıda Bulunma ve Protokol Yönetişimi](#13-katk%C4%B1da-bulunma-ve-protokol-y%C3%B6neti%C5%9Fimi)
+14. [Kaynak Gösterme (Atıf)](#14-kaynak-g%C3%B6sterme-at%C4%B1f)
 
 ---
 
@@ -88,6 +105,9 @@ Kurumsal güvenin düşük olduğu ekosistemlerde aktörler, *"ben emek verirsem
 ---
 
 ## 2. Medeniyetler Tarihinde Bilgi Tekeli ve Açık Bilim Devrimleri
+
+![Medeniyetler Tarihinde Bilgi Köprüsü](gorseller/medeniyet-koprusu.svg)
+*Beytülhikme'den matbaaya, Doğu Asya'dan modern açık bilim ve algoritma ekosistemlerine uzanan kesintisiz bilgi akışı.*
 
 Açık kaynak kültürü 2000'lerde GitHub ile başlamadı; insanlık tarihindeki **"bilgiyi kamulaştırma" (açık bilim)** ile **"bilgiyi tekelleştirme" (lonca sırrı)** arasındaki yüzlerce yıllık mücadelenin dijital çağa taşınmış halidir. Her toplumun bugün teknoloji üretiminde durduğu yer, matbaaya, mülkiyet hukukuna, devlete ve usta-çırak ilişkisine tarihsel olarak nasıl yaklaştığının bir sonucudur.
 
@@ -240,6 +260,9 @@ Açık kaynak ekosisteminde önde gelen ülkelerin üniversiteleri yazılımı k
 
 ## 7. Bilim Felsefesi ve Epistemoloji Perspektifinden Açık Kaynak
 
+![Merton CUDOS Normları ve Açık Bilim Pusulası](gorseller/merton-cudos.svg)
+*Robert K. Merton'ın CUDOS normları: Komünalizm, Evrenselcilik, Çıkarsızlık ve Örgütlü Şüphecilik.*
+
 Açık kaynak yalnızca bir yazılım lisanslama tercihi değil, **bilimsel bilginin doğasına ilişkin epistemolojik bir duruştur**:
 
 * **Robert K. Merton ve CUDOS Normları:** Bilim sosyolojisinin kurucusu Merton, sağlıklı bir bilgi üretim ekosisteminin dört temel norma dayandığını belirtir:
@@ -275,6 +298,26 @@ Tarihsel olarak Anadolu ve Osmanlı toplumunda **küçük ölçekli, yüz yüze 
 
 ## 9. Katedralden Pazara: Çok Katmanlı Dönüşüm Protokolü
 
+![Katedral ve Pazar: Kapalı Devre vs. Açık Kaynak](gorseller/katedral-ve-pazar.svg)
+*Sol: Kapalı devre, kapı bekçiliği ve epistemik kıtlık (Katedral). Sağ: Şeffaf paylaşım, kolektif üretim ve epistemik bolluk (Pazar).*
+
+```mermaid
+flowchart LR
+    subgraph K["Kapalı Devre (Kıtlık)"]
+        K1["Gizli Bilgi / İç Çatal"] --> K2["Kapı Bekçiliği & Devrecilik"]
+        K2 --> K3["Düşük Güven & Teknik Borç"]
+        K3 --> K1
+    end
+
+    subgraph P["Açık Protokol (Bolluk)"]
+        P1["Kamusal Bilgi / Upstream PR"] --> P2["Örgütlü Şüphecilik (Code Review)"]
+        P2 --> P3["Bileşik Kalite & Küresel İtibar"]
+        P3 --> P1
+    end
+
+    K -. "Teşvik Reformu + Açık Arşiv" .-> P
+```
+
 | Katman | Somut Eylem Adımları | Beklenen Yapısal Etki |
 | :--- | :--- | :--- |
 | **Bireysel Geliştirici** | • Kütüphane hatasında `node_modules` / `site-packages` içine girip kaynak kodu okumak.<br>• Dokümantasyon düzeltmesi, birim testi veya tekrarlanabilir `Issue` gibi mikro katkılarla başlamak.<br>• Ders notlarını ve araçları temiz `README` ile kamuya açmak (*Learn in Public*). | Tüketici psikolojisinden çıkıp küresel mühendislik standardı ve teknik otorite kazanmak. |
@@ -285,6 +328,9 @@ Tarihsel olarak Anadolu ve Osmanlı toplumunda **küçük ölçekli, yüz yüze 
 ---
 
 ## 10. Kampüsler İçin Açık Ders ve Sınav Arşivi Mimarisi
+
+![Kampüs Açık Ders ve Sınav Arşivi](gorseller/kampus-acik-arsiv.svg)
+*Ortak bir açık kitaptan dallanan versiyon kontrollü kampüs arşivi: herkes için eşit, doğrulanabilir ve devredilebilir bilgi.*
 
 Herhangi bir üniversite bölümünde **bilgi tekelini kırmak** ve öğrencilere gerçek `Git / Pull Request` pratiği kazandırmak için kullanılabilecek standart açık arşiv dizin yapısı:
 
@@ -313,7 +359,11 @@ bolum-acik-arsiv/
     └── pdf-to-markdown.py        # Taranmış sınav kâğıtlarını temiz Markdown'a çeviren betik
 ```
 
-> **Hazır Şablon:** Bu yapının kopyalanıp doğrudan kullanılabilecek çalışan hali [`sablonlar/bolum-acik-arsiv/`](sablonlar/bolum-acik-arsiv/) dizininde yer almaktadır.
+> **Hızlı Kurulum:** Kendi bölümünüz için bu yapıyı tek komutla oluşturmak, `LICENSE` dosyasını eklemek ve ders kataloğunu hazırlamak için:
+> ```bash
+> python araclar/arsiv-olustur.py -u "Üniversite Adı" -b "Bölüm Adı" --ders "1:Algoritma ve Programlama"
+> ```
+> Ayrıntılı kurulum, telif/KVKK kontrol listesi ve *Gedächtnisprotokoll* yöntemi için [`rehberler/kampus-arsiv-baslangic.md`](rehberler/kampus-arsiv-baslangic.md) rehberine, şablonun kendisine ise [`sablonlar/bolum-acik-arsiv/`](sablonlar/bolum-acik-arsiv/) dizinine göz atabilirsiniz.
 
 > **Hukuki ve Etik Güvence Protokolü:** Arşive telif hakkı ihtilafı doğurabilecek kapalı kurum dokümanları yerine; öğrencilerin kendi tuttukları ders notları, sınav sonrası ortak hafızayla derlenen soru özetleri ve öğrencilerin kendi yazdığı özgün çözüm anlatımları eklenmelidir.
 
@@ -372,6 +422,23 @@ git checkout -b katki/yeni-analiz
 3. Açıklayıcı bir commit mesajıyla kaydedin (`git commit -m "Ekle: Osmanlı vakıf kütüphaneleri analizi"`).
 4. Dalınızı gönderin (`git push origin katki/yeni-analiz`) ve bir **Pull Request** açın.
 
-Ayrıntılı katkı kuralları için [CONTRIBUTING.md](CONTRIBUTING.md), topluluk ilkeleri için [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md) ve lisans metni için [LICENSE](LICENSE) dosyalarını inceleyebilirsiniz.
+Ayrıntılı katkı kuralları için [CONTRIBUTING.md](CONTRIBUTING.md), ilk açık kaynak katkınız için [İlk PR Rehberi](rehberler/ilk-pr-rehberi.md), topluluk ilkeleri için [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md), sürüm geçmişi için [CHANGELOG.md](CHANGELOG.md) ve lisans metni için [LICENSE](LICENSE) dosyalarını inceleyebilirsiniz.
+
+---
+
+## 14. Kaynak Gösterme (Atıf)
+
+Bu çalışmaya akademik metinlerde, sunumlarda veya açık arşivlerinizde atıf yapmak için GitHub'daki **"Cite this repository"** düğmesini (bkz. [`CITATION.cff`](CITATION.cff)) veya aşağıdaki kısa biçimi kullanabilirsiniz:
+
+```bibtex
+@misc{cetin2026acikilim,
+  author       = {Çetin, Bahattin Yunus},
+  title        = {Açık İlim Protokolü: Kapalı Devre Kültüründen Kamusal Akıl Mimarisine},
+  year         = {2026},
+  version      = {2.0.0},
+  publisher    = {GitHub},
+  url          = {https://github.com/bahattinyunus/acik-ilim-protokolu}
+}
+```
 
 > *Bu metin **CC BY-SA 4.0** lisansı ile kamuya armağan edilmiştir. Kaynak göstermek ve türevlerini aynı açıklıkla paylaşmak koşuluyla kopyalanabilir, çoğaltılabilir ve geliştirilebilir.*

@@ -6,8 +6,11 @@
 
 - **İçerik ve Analiz:** Yeni tarihsel vakalar, sosyolojik analizler, ülke modelleri, kurumsal dönüşüm örnekleri veya teolojik/felsefi perspektifler.
 - **Kaynakça ve Doğrulama:** Mevcut iddiaları güçlendiren birincil kaynaklar, kitap/makale atıfları veya veri güncellemeleri.
-- **Şablon ve Araçlar:** `sablonlar/bolum-acik-arsiv/` altındaki ders/sınav arşivi şablonları veya PDF/Markdown dönüştürme araçları.
+- **Şablon ve Araçlar:** `araclar/` ve `sablonlar/bolum-acik-arsiv/` altındaki CLI betikleri, ders/sınav arşivi şablonları veya PDF/Markdown dönüştürme araçları.
+- **Rehberler ve Sözlük:** `rehberler/` altındaki uygulama kılavuzları (ilk PR, OSPO, kampüs arşivi, kavram sözlüğü).
 - **Dil ve Biçim:** Türkçe imla, anlatım açıklığı, Markdown bağlantıları ve erişilebilirlik iyileştirmeleri.
+
+> İlk kez açık kaynak katkısı yapıyorsanız adım adım anlatım için [İlk PR Rehberi](rehberler/ilk-pr-rehberi.md) dosyasına göz atabilirsiniz.
 
 ## Katkı Akışı
 
@@ -24,7 +27,12 @@
    - `Ekle:` Yeni bölüm, vaka analizi, kaynakça veya araç (örn. `Ekle: Osmanlı vakıf kütüphaneleri analizi`)
    - `Düzelt:` İmla, bağlantı, olgusal hata veya kod hatası
    - `Güncelle:` Mevcut içeriğin genişletilmesi veya netleştirilmesi
-4. Dalınızı kendi fork'unuza gönderin (`git push origin katki/kisa-aciklama`) ve bir **Pull Request** açın.
+4. Pull Request açmadan önce doğrulama ve testleri çalıştırın:
+   ```bash
+   python -m unittest discover -s tests -v
+   python araclar/arsiv-dogrula.py --repo
+   ```
+5. Dalınızı kendi fork'unuza gönderin (`git push origin katki/kisa-aciklama`) ve bir **Pull Request** açın.
 
 ## İçerik ve Kaynak İlkeleri
 

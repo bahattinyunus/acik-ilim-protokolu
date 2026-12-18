@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="1200" height="340" role="img" aria-label="Kampüs Açık Arşivi Git İş Akışı">
+  <defs>
+    <linearGradient id="kbg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#162447"/>
+      <stop offset="50%" stop-color="#183A4A"/>
+      <stop offset="100%" stop-color="#162447"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="340" rx="18" fill="url(#kbg)"/>
+  <rect x="16" y="16" width="1168" height="308" rx="12" fill="none" stroke="#C99A49" stroke-opacity="0.35" stroke-width="1.2"/>
+
+  <text x="600" y="56" text-anchor="middle" fill="#E7C57D" font-family="Georgia, 'Times New Roman', serif" font-size="22" letter-spacing="1.4">KAMPÜS AÇIK ARŞİVİ · VERSİYON KONTROLLÜ AKIŞ</text>
+  <line x1="380" y1="70" x2="820" y2="70" stroke="#C99A49" stroke-opacity="0.55" stroke-width="1.3"/>
+
+  <!-- Main branch line -->
+  <line x1="120" y1="190" x2="1080" y2="190" stroke="#E7C57D" stroke-width="3.5"/>
+
+  <!-- Upper branch (ders-notlari) -->
+  <path d="M 270 190 C 330 190, 340 122, 410 122 H 690 C 760 122, 770 190, 830 190" fill="none" stroke="#7FD1C8" stroke-width="2.6"/>
+
+  <!-- Lower branch (cikmis-sorular & cozumler) -->
+  <path d="M 270 190 C 330 190, 340 258, 410 258 H 690 C 760 258, 770 190, 830 190" fill="none" stroke="#C99A49" stroke-width="2.6"/>
+
+  <!-- Start node -->
+  <circle cx="145" cy="190" r="14" fill="#0F1A33" stroke="#E7C57D" stroke-width="3"/>
+  <text x="145" y="232" text-anchor="middle" fill="#F6F1E7" font-family="'Segoe UI', Arial, sans-serif" font-size="13" font-weight="bold">arsiv-olustur.py</text>
+  <text x="145" y="250" text-anchor="middle" fill="#7FD1C8" font-family="'Segoe UI', Arial, sans-serif" font-size="11.5">CC BY-SA 4.0</text>
+
+  <!-- Fork node -->
+  <circle cx="270" cy="190" r="10" fill="#E7C57D"/>
+  <text x="270" y="166" text-anchor="middle" fill="#F6F1E7" font-family="'Segoe UI', Arial, sans-serif" font-size="12" opacity="0.85">Fork &amp; Dal</text>
+
+  <!-- Upper branch card -->
+  <rect x="445" y="96" width="210" height="52" rx="10" fill="#0F1A33" stroke="#7FD1C8" stroke-width="1.8"/>
+  <text x="550" y="119" text-anchor="middle" fill="#7FD1C8" font-family="'Consolas', monospace" font-size="13" font-weight="bold">ders-notlari/</text>
+  <text x="550" y="137" text-anchor="middle" fill="#F6F1E7" font-family="'Segoe UI', Arial, sans-serif" font-size="11.5">Özgün öğrenci notları</text>
+
+  <!-- Center main branch card -->
+  <rect x="445" y="164" width="210" height="52" rx="10" fill="#0F1A33" stroke="#E7C57D" stroke-width="1.8"/>
+  <text x="550" y="187" text-anchor="middle" fill="#E7C57D" font-family="'Consolas', monospace" font-size="13" font-weight="bold">cikmis-sorular/</text>
+  <text x="550" y="205" text-anchor="middle" fill="#F6F1E7" font-family="'Segoe UI', Arial, sans-serif" font-size="11.5">Gedächtnisprotokoll özetleri</text>
+
+  <!-- Lower branch card -->
+  <rect x="445" y="232" width="210" height="52" rx="10" fill="#0F1A33" stroke="#C99A49" stroke-width="1.8"/>
+  <text x="550" y="255" text-anchor="middle" fill="#E7C57D" font-family="'Consolas', monospace" font-size="13" font-weight="bold">cozumler/</text>
+  <text x="550" y="273" text-anchor="middle" fill="#F6F1E7" font-family="'Segoe UI', Arial, sans-serif" font-size="11.5">Açıklamalı PR çözümleri</text>
+
+  <!-- Merge node -->
+  <circle cx="830" cy="190" r="10" fill="#7FD1C8"/>
+  <text x="830" y="166" text-anchor="middle" fill="#F6F1E7" font-family="'Segoe UI', Arial, sans-serif" font-size="12" opacity="0.85">Pull Request</text>
+
+  <!-- CI node -->
+  <circle cx="945" cy="190" r="12" fill="#0F1A33" stroke="#7FD1C8" stroke-width="2.8"/>
+  <text x="945" y="232" text-anchor="middle" fill="#F6F1E7" font-family="'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="bold">Doğrulama</text>
+  <text x="945" y="250" text-anchor="middle" fill="#7FD1C8" font-family="'Segoe UI', Arial, sans-serif" font-size="11">Adlandırma &amp; Link</text>
+
+  <!-- End node -->
+  <circle cx="1055" cy="190" r="15" fill="#C99A49" stroke="#F6F1E7" stroke-width="2.2"/>
+  <text x="1055" y="232" text-anchor="middle" fill="#E7C57D" font-family="'Segoe UI', Arial, sans-serif" font-size="13" font-weight="bold">Kamusal Arşiv</text>
+  <text x="1055" y="250" text-anchor="middle" fill="#F6F1E7" font-family="'Segoe UI', Arial, sans-serif" font-size="11">Herkes için eşit</text>
+</svg>

@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 440" width="1200" height="440" role="img" aria-label="Merton CUDOS Normları ve Açık Bilim Pusulası">
+  <defs>
+    <radialGradient id="cbg" cx="50%" cy="52%" r="65%">
+      <stop offset="0%" stop-color="#1D3557"/>
+      <stop offset="65%" stop-color="#162447"/>
+      <stop offset="100%" stop-color="#0D162B"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1200" height="440" rx="18" fill="url(#cbg)"/>
+  <rect x="16" y="16" width="1168" height="408" rx="12" fill="none" stroke="#C99A49" stroke-opacity="0.35" stroke-width="1.2"/>
+
+  <text x="600" y="58" text-anchor="middle" fill="#E7C57D" font-family="Georgia, 'Times New Roman', serif" font-size="23" letter-spacing="1.5">ROBERT K. MERTON · CUDOS PUSULASI</text>
+  <line x1="430" y1="73" x2="770" y2="73" stroke="#C99A49" stroke-opacity="0.6" stroke-width="1.4"/>
+
+  <!-- Astrolabe concentric rings -->
+  <g transform="translate(600,248)">
+    <circle r="138" fill="none" stroke="#C99A49" stroke-opacity="0.22" stroke-width="1.2"/>
+    <circle r="102" fill="none" stroke="#48A9A6" stroke-opacity="0.35" stroke-width="1.2" stroke-dasharray="5 5"/>
+    <circle r="68" fill="#0F1A33" stroke="#E7C57D" stroke-width="2.4"/>
+    <polygon points="0,-82 8,-68 -8,-68" fill="#E7C57D"/>
+    <polygon points="0,82 8,68 -8,68" fill="#E7C57D"/>
+    <polygon points="-82,0 -68,-8 -68,8" fill="#48A9A6"/>
+    <polygon points="82,0 68,-8 68,8" fill="#48A9A6"/>
+    <text x="0" y="-4" text-anchor="middle" fill="#E7C57D" font-family="Georgia, serif" font-size="22" font-weight="bold" letter-spacing="2">CUDOS</text>
+    <text x="0" y="18" text-anchor="middle" fill="#F6F1E7" font-family="'Segoe UI', Arial, sans-serif" font-size="11.5" opacity="0.85">AÇIK BİLİM</text>
+    <text x="0" y="34" text-anchor="middle" fill="#7FD1C8" font-family="'Segoe UI', Arial, sans-serif" font-size="11" opacity="0.9">EPİSTEMOLOJİSİ</text>
+  </g>
+
+  <!-- Connector lines -->
+  <line x1="435" y1="168" x2="545" y2="208" stroke="#C99A49" stroke-width="1.6" stroke-opacity="0.65"/>
+  <line x1="765" y1="168" x2="655" y2="208" stroke="#C99A49" stroke-width="1.6" stroke-opacity="0.65"/>
+  <line x1="435" y1="328" x2="545" y2="288" stroke="#48A9A6" stroke-width="1.6" stroke-opacity="0.65"/>
+  <line x1="765" y1="328" x2="655" y2="288" stroke="#48A9A6" stroke-width="1.6" stroke-opacity="0.65"/>
+
+  <!-- C -->
+  <rect x="75" y="108" width="360" height="118" rx="12" fill="#0F1A33" fill-opacity="0.86" stroke="#C99A49" stroke-opacity="0.65"/>
+  <text x="102" y="142" fill="#E7C57D" font-family="Georgia, serif" font-size="18" font-weight="bold">C · Komünalizm</text>
+  <text x="102" y="168" fill="#F6F1E7" font-family="'Segoe UI', Arial, sans-serif" font-size="13.5" opacity="0.92">Bilgi tüm topluluğun ortak mirasıdır.</text>
+  <text x="102" y="191" fill="#7FD1C8" font-family="'Segoe UI', Arial, sans-serif" font-size="12.5">Gizlilik, bilimsel ilerlemenin düşmanıdır.</text>
+
+  <!-- U -->
+  <rect x="765" y="108" width="360" height="118" rx="12" fill="#0F1A33" fill-opacity="0.86" stroke="#C99A49" stroke-opacity="0.65"/>
+  <text x="792" y="142" fill="#E7C57D" font-family="Georgia, serif" font-size="18" font-weight="bold">U · Evrenselcilik</text>
+  <text x="792" y="168" fill="#F6F1E7" font-family="'Segoe UI', Arial, sans-serif" font-size="13.5" opacity="0.92">Kodun ve fikrin değeri statüye değil,</text>
+  <text x="792" y="191" fill="#7FD1C8" font-family="'Segoe UI', Arial, sans-serif" font-size="12.5">yalnızca teknik doğruluğa göre ölçülür.</text>
+
+  <!-- D -->
+  <rect x="75" y="270" width="360" height="118" rx="12" fill="#0F1A33" fill-opacity="0.86" stroke="#48A9A6" stroke-opacity="0.65"/>
+  <text x="102" y="304" fill="#E7C57D" font-family="Georgia, serif" font-size="18" font-weight="bold">D · Çıkarsızlık</text>
+  <text x="102" y="330" fill="#F6F1E7" font-family="'Segoe UI', Arial, sans-serif" font-size="13.5" opacity="0.92">Bilgi üretimi dar zümre çıkarlarının ve</text>
+  <text x="102" y="353" fill="#7FD1C8" font-family="'Segoe UI', Arial, sans-serif" font-size="12.5">bireysel kapı bekçiliğinin üstündedir.</text>
+
+  <!-- OS -->
+  <rect x="765" y="270" width="360" height="118" rx="12" fill="#0F1A33" fill-opacity="0.86" stroke="#48A9A6" stroke-opacity="0.65"/>
+  <text x="792" y="304" fill="#E7C57D" font-family="Georgia, serif" font-size="18" font-weight="bold">OS · Örgütlü Şüphecilik</text>
+  <text x="792" y="330" fill="#F6F1E7" font-family="'Segoe UI', Arial, sans-serif" font-size="13.5" opacity="0.92">Her iddia ve kod, açık eleştiriye ve</text>
+  <text x="792" y="353" fill="#7FD1C8" font-family="'Segoe UI', Arial, sans-serif" font-size="12.5">Code Review / Peer Review süzgecine açıktır.</text>
+</svg>

@@ -1,0 +1,39 @@
+name: Depo Doğrulama ve Testler
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  dogrula:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Depoyu indir
+        uses: actions/checkout@v4
+
+      - name: Python kur
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Python sözdizimi kontrolü
+        run: |
+          python -m py_compile \
+            araclar/arsiv-olustur.py \
+            araclar/arsiv-dogrula.py \
+            sablonlar/bolum-acik-arsiv/araclar/katalog-guncelle.py \
+            sablonlar/bolum-acik-arsiv/araclar/pdf-to-markdown.py
+
+      - name: Birim testlerini çalıştır
+        run: python -m unittest discover -s tests -v
+
+      - name: Depo bağlantıları ve yapıyı doğrula
+        run: python araclar/arsiv-dogrula.py --repo
+
+      - name: Şablon arşivi doğrula
+        run: python araclar/arsiv-dogrula.py --arsiv sablonlar/bolum-acik-arsiv --lisans-opsiyonel
+
+      - name: Şablon ders kataloğu güncelliğini denetle
+        run: python sablonlar/bolum-acik-arsiv/araclar/katalog-guncelle.py --kontrol

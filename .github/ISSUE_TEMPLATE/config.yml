@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Katkıda Bulunma Rehberi
+    url: https://github.com/bahattinyunus/acik-ilim-protokolu/blob/main/CONTRIBUTING.md
+    about: Pull Request göndermeden önce katkı ilkelerini inceleyin.
+  - name: İlk PR Rehberi
+    url: https://github.com/bahattinyunus/acik-ilim-protokolu/blob/main/rehberler/ilk-pr-rehberi.md
+    about: İlk açık kaynak katkınızı yaparken adım adım yol haritası.

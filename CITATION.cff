@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+title: "Açık İlim Protokolü: Kapalı Devre Kültüründen Kamusal Akıl Mimarisine"
+message: "Bu çalışmaya veya kampüs açık arşiv şablonuna atıf yapmak için aşağıdaki bilgileri kullanabilirsiniz."
+type: software
+authors:
+  - family-names: "Çetin"
+    given-names: "Bahattin Yunus"
+    email: "bahattinyunuscetin@hotmail.com"
+repository-code: "https://github.com/bahattinyunus/acik-ilim-protokolu"
+url: "https://github.com/bahattinyunus/acik-ilim-protokolu"
+license: CC-BY-SA-4.0
+version: "2.0.0"
+date-released: "2026-12-18"
+keywords:
+  - acik-kaynak
+  - open-source
+  - acik-bilim
+  - open-science
+  - epistemoloji
+  - sosyoloji
+  - akademi
+  - kampus-arsivi
+  - ospo

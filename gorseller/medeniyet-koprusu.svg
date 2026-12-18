@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" width="1200" height="420" role="img" aria-label="Medeniyetler Tarihinde Bilgi Köprüsü">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0F1A33"/>
+      <stop offset="55%" stop-color="#162447"/>
+      <stop offset="100%" stop-color="#143642"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#C99A49"/>
+      <stop offset="50%" stop-color="#E7C57D"/>
+      <stop offset="100%" stop-color="#48A9A6"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="420" rx="18" fill="url(#bg)"/>
+  <rect x="16" y="16" width="1168" height="388" rx="12" fill="none" stroke="#C99A49" stroke-opacity="0.35" stroke-width="1.2"/>
+
+  <!-- Title -->
+  <text x="600" y="64" text-anchor="middle" fill="#E7C57D" font-family="Georgia, 'Times New Roman', serif" font-size="24" letter-spacing="1.5">MEDENİYETLER TARİHİNDE BİLGİ AKIŞI</text>
+  <line x1="410" y1="80" x2="790" y2="80" stroke="url(#gold)" stroke-width="1.5" stroke-opacity="0.7"/>
+
+  <!-- Sweeping astrolabe arc -->
+  <path d="M 110 215 Q 600 105 1090 215" fill="none" stroke="url(#gold)" stroke-width="2.5" stroke-dasharray="6 5" stroke-opacity="0.75"/>
+  <line x1="150" y1="205" x2="1050" y2="205" stroke="url(#gold)" stroke-width="2.2"/>
+
+  <!-- Node 1 -->
+  <g transform="translate(150,205)">
+    <circle r="22" fill="#162447" stroke="#C99A49" stroke-width="2.5"/>
+    <circle r="10" fill="none" stroke="#E7C57D" stroke-width="1.5"/>
+    <circle r="3" fill="#E7C57D"/>
+    <rect x="-112" y="42" width="224" height="122" rx="10" fill="#0F1A33" fill-opacity="0.82" stroke="#C99A49" stroke-opacity="0.55"/>
+    <text x="0" y="72" text-anchor="middle" fill="#E7C57D" font-family="Georgia, serif" font-size="16" font-weight="bold">İslam &amp; Vakıf</text>
+    <text x="0" y="96" text-anchor="middle" fill="#F6F1E7" font-family="'Segoe UI', Arial, sans-serif" font-size="12.5" opacity="0.9">Beytülhikme &amp; Medreseler</text>
+    <text x="0" y="116" text-anchor="middle" fill="#F6F1E7" font-family="'Segoe UI', Arial, sans-serif" font-size="12.5" opacity="0.82">Şerh / Haşiye (Fork &amp; PR)</text>
+    <text x="0" y="138" text-anchor="middle" fill="#7FD1C8" font-family="'Segoe UI', Arial, sans-serif" font-size="11.5">Sadaka-i Câriye İlkesi</text>
+  </g>
+
+  <!-- Node 2 -->
+  <g transform="translate(450,205)">
+    <circle r="22" fill="#162447" stroke="#D9B166" stroke-width="2.5"/>
+    <rect x="-8" y="-8" width="16" height="16" fill="none" stroke="#E7C57D" stroke-width="1.5"/>
+    <line x1="-8" y1="0" x2="8" y2="0" stroke="#E7C57D" stroke-width="1.2"/>
+    <rect x="-112" y="42" width="224" height="122" rx="10" fill="#0F1A33" fill-opacity="0.82" stroke="#D9B166" stroke-opacity="0.55"/>
+    <text x="0" y="72" text-anchor="middle" fill="#E7C57D" font-family="Georgia, serif" font-size="16" font-weight="bold">Matbaa &amp; Açık Bilim</text>
+    <text x="0" y="96" text-anchor="middle" fill="#F6F1E7" font-family="'Segoe UI', Arial, sans-serif" font-size="12.5" opacity="0.9">1450 Matbaa &amp; Reform</text>
+    <text x="0" y="116" text-anchor="middle" fill="#F6F1E7" font-family="'Segoe UI', Arial, sans-serif" font-size="12.5" opacity="0.82">1660 Royal Society</text>
+    <text x="0" y="138" text-anchor="middle" fill="#7FD1C8" font-family="'Segoe UI', Arial, sans-serif" font-size="11.5">Öncelik Hakkı &amp; Yayın</text>
+  </g>
+
+  <!-- Node 3 -->
+  <g transform="translate(750,205)">
+    <circle r="22" fill="#162447" stroke="#8FB89E" stroke-width="2.5"/>
+    <polygon points="0,-10 10,0 0,10 -10,0" fill="none" stroke="#7FD1C8" stroke-width="1.5"/>
+    <rect x="-112" y="42" width="224" height="122" rx="10" fill="#0F1A33" fill-opacity="0.82" stroke="#48A9A6" stroke-opacity="0.55"/>
+    <text x="0" y="72" text-anchor="middle" fill="#E7C57D" font-family="Georgia, serif" font-size="16" font-weight="bold">Stratejik Açılım</text>
+    <text x="0" y="96" text-anchor="middle" fill="#F6F1E7" font-family="'Segoe UI', Arial, sans-serif" font-size="12.5" opacity="0.9">Doğu Asya &amp; Hindistan</text>
+    <text x="0" y="116" text-anchor="middle" fill="#F6F1E7" font-family="'Segoe UI', Arial, sans-serif" font-size="12.5" opacity="0.82">OpenAtom &amp; FOSSEE</text>
+    <text x="0" y="138" text-anchor="middle" fill="#7FD1C8" font-family="'Segoe UI', Arial, sans-serif" font-size="11.5">Open-Weights &amp; Standartlar</text>
+  </g>
+
+  <!-- Node 4 -->
+  <g transform="translate(1050,205)">
+    <circle r="22" fill="#162447" stroke="#48A9A6" stroke-width="2.5"/>
+    <polygon points="0,-10 9,5 -9,5" fill="none" stroke="#7FD1C8" stroke-width="1.5"/>
+    <rect x="-112" y="42" width="224" height="122" rx="10" fill="#0F1A33" fill-opacity="0.82" stroke="#48A9A6" stroke-opacity="0.65"/>
+    <text x="0" y="72" text-anchor="middle" fill="#E7C57D" font-family="Georgia, serif" font-size="16" font-weight="bold">Çekirdek &amp; Algoritma</text>
+    <text x="0" y="96" text-anchor="middle" fill="#F6F1E7" font-family="'Segoe UI', Arial, sans-serif" font-size="12.5" opacity="0.9">Doğu Avrupa &amp; Rusya</text>
+    <text x="0" y="116" text-anchor="middle" fill="#F6F1E7" font-family="'Segoe UI', Arial, sans-serif" font-size="12.5" opacity="0.82">Matematiksel Derinlik</text>
+    <text x="0" y="138" text-anchor="middle" fill="#7FD1C8" font-family="'Segoe UI', Arial, sans-serif" font-size="11.5">Nginx · Kotlin · ClickHouse</text>
+  </g>
+
+  <!-- Subtle era labels above -->
+  <text x="150" y="166" text-anchor="middle" fill="#F6F1E7" font-family="'Segoe UI', Arial, sans-serif" font-size="11.5" opacity="0.7" letter-spacing="1">VIII – XV. YY</text>
+  <text x="450" y="166" text-anchor="middle" fill="#F6F1E7" font-family="'Segoe UI', Arial, sans-serif" font-size="11.5" opacity="0.7" letter-spacing="1">XV – XVII. YY</text>
+  <text x="750" y="166" text-anchor="middle" fill="#F6F1E7" font-family="'Segoe UI', Arial, sans-serif" font-size="11.5" opacity="0.7" letter-spacing="1">XX – XXI. YY</text>
+  <text x="1050" y="166" text-anchor="middle" fill="#F6F1E7" font-family="'Segoe UI', Arial, sans-serif" font-size="11.5" opacity="0.7" letter-spacing="1">1991 – BUGÜN</text>
+</svg>

@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" width="1200" height="400" role="img" aria-label="Katedral ve Pazar Karşılaştırması">
+  <defs>
+    <linearGradient id="leftBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0D1424"/>
+      <stop offset="100%" stop-color="#1A2238"/>
+    </linearGradient>
+    <linearGradient id="rightBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#143642"/>
+      <stop offset="100%" stop-color="#1F6F78"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="400" rx="18" fill="#0D1424"/>
+  <!-- Left panel: Cathedral -->
+  <path d="M 18 18 H 588 V 382 H 18 A 12 12 0 0 1 6 370 V 30 A 12 12 0 0 1 18 18 Z" fill="url(#leftBg)" stroke="#6C7A96" stroke-opacity="0.45"/>
+  <!-- Right panel: Bazaar -->
+  <path d="M 612 18 H 1182 A 12 12 0 0 1 1194 30 V 370 A 12 12 0 0 1 1182 382 H 612 V 18 Z" fill="url(#rightBg)" stroke="#E7C57D" stroke-opacity="0.55"/>
+
+  <!-- Left geometric closed arch icon -->
+  <g transform="translate(297,88)" stroke="#9AA5B8" fill="none" stroke-width="2">
+    <path d="M -26 24 V -4 A 26 26 0 0 1 26 -4 V 24 Z"/>
+    <line x1="0" y1="-30" x2="0" y2="24"/>
+    <circle cx="0" cy="6" r="5" fill="#1A2238"/>
+  </g>
+  <text x="297" y="148" text-anchor="middle" fill="#D5DCE8" font-family="Georgia, serif" font-size="24" font-weight="bold" letter-spacing="1">KATEDRAL</text>
+  <text x="297" y="172" text-anchor="middle" fill="#9AA5B8" font-family="'Segoe UI', Arial, sans-serif" font-size="13" letter-spacing="1">KAPALI DEVRE · EPİSTEMİK KITLIK</text>
+  <line x1="150" y1="188" x2="444" y2="188" stroke="#6C7A96" stroke-opacity="0.5"/>
+
+  <g font-family="'Segoe UI', Arial, sans-serif" font-size="14.5" fill="#E2E8F0" opacity="0.9">
+    <text x="115" y="226">•  Bilgi sadakat ve devre karşılığı dağıtılır</text>
+    <text x="115" y="258">•  Kapalı gruplar ve kişisel PDF tekelleri</text>
+    <text x="115" y="290">•  Upstream yerine kurum içi kirli yamalar</text>
+    <text x="115" y="322">•  Düşük güven, yüksek teknik borç ve kopya korkusu</text>
+  </g>
+
+  <!-- Right geometric open network icon -->
+  <g transform="translate(903,88)" stroke="#E7C57D" fill="none" stroke-width="2">
+    <circle cx="0" cy="-14" r="6" fill="#1F6F78"/>
+    <circle cx="-22" cy="14" r="6" fill="#1F6F78"/>
+    <circle cx="22" cy="14" r="6" fill="#1F6F78"/>
+    <circle cx="0" cy="14" r="4" fill="#E7C57D"/>
+    <line x1="0" y1="-8" x2="-19" y2="9"/>
+    <line x1="0" y1="-8" x2="19" y2="9"/>
+    <line x1="-16" y1="14" x2="16" y2="14"/>
+  </g>
+  <text x="903" y="148" text-anchor="middle" fill="#F6F1E7" font-family="Georgia, serif" font-size="24" font-weight="bold" letter-spacing="1">PAZAR</text>
+  <text x="903" y="172" text-anchor="middle" fill="#E7C57D" font-family="'Segoe UI', Arial, sans-serif" font-size="13" letter-spacing="1">AÇIK PROTOKOL · EPİSTEMİK BOLLUK</text>
+  <line x1="756" y1="188" x2="1050" y2="188" stroke="#E7C57D" stroke-opacity="0.65"/>
+
+  <g font-family="'Segoe UI', Arial, sans-serif" font-size="14.5" fill="#F6F1E7">
+    <text x="710" y="226">•  Bilgi herkesin erişebildiği ortak altyapıdır</text>
+    <text x="710" y="258">•  CC BY-SA 4.0 açık ders ve sınav arşivleri</text>
+    <text x="710" y="290">•  Upstream-First kültür ve şeffaf Code Review</text>
+    <text x="710" y="322">•  Anonim liyakat, bileşik kalite ve küresel itibar</text>
+  </g>
+
+  <!-- Center bridge badge -->
+  <circle cx="600" cy="200" r="36" fill="#C99A49" stroke="#F6F1E7" stroke-width="2.5"/>
+  <path d="M 586 200 H 612 M 604 190 L 614 200 L 604 210" fill="none" stroke="#0F1A33" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
