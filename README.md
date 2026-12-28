@@ -2,6 +2,9 @@
 
 # Açık İlim Protokolü: Kapalı Devre Kültüründen Kamusal Akıl Mimarisine
 
+> *“İnsan bu dünyaya ilim ve dua vasıtasıyla tekemmül etmek için gelmiştir.”*  
+> — **Bediüzzaman Said Nursî**
+
 [![Lisans: CC BY-SA 4.0](https://img.shields.io/badge/Lisans-CC%20BY--SA%204.0-lightgrey.svg)](LICENSE)
 [![Doğrulama](https://github.com/bahattinyunus/acik-ilim-protokolu/actions/workflows/dogrulama.yml/badge.svg)](https://github.com/bahattinyunus/acik-ilim-protokolu/actions/workflows/dogrulama.yml)
 [![Durum: Yaşayan Protokol](https://img.shields.io/badge/Durum-Ya%C5%9Fayan%20Protokol-2ea44f.svg)](CHANGELOG.md)
