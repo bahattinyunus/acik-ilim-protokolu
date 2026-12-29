@@ -445,3 +445,10 @@ Bu çalışmaya akademik metinlerde, sunumlarda veya açık arşivlerinizde atı
 ```
 
 > *Bu metin **CC BY-SA 4.0** lisansı ile kamuya armağan edilmiştir. Kaynak göstermek ve türevlerini aynı açıklıkla paylaşmak koşuluyla kopyalanabilir, çoğaltılabilir ve geliştirilebilir.*
+
+---
+
+<p align="center">
+  <em>“İnsan bu dünyaya ilim ve dua vasıtasıyla tekemmül etmek için gelmiştir.”</em><br>
+  <sub>— Bediüzzaman Said Nursî</sub>
+</p>
